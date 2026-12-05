@@ -1,10 +1,10 @@
-> **Team tree:** this standalone snapshot is also nested under [`RICHPROPJC/sov-cli`](https://github.com/RICHPROPJC/sov-cli) as `sov-data-cli/` (commit `f611505` on 2026-12-05). Prefer the monorepo for how `sov-cli` and `sov-data-cli` run together — see `docs/TEAM_RUNTIME.md` there. This repo is kept as a mirror; it was not deleted.
+> **Team tree:** this standalone snapshot is also nested under [`RICHPROPJC/sov-cli`](https://github.com/RICHPROPJC/sov-cli) as `sov-data-cli/`. Prefer the monorepo for how `sov-cli` and `sov-data-cli` run together — see `docs/TEAM_RUNTIME.md` there. This repo is kept as a mirror; it was not deleted.
 
 # sov-data-cli
 
-Personal snapshot of a Rust **data** CLI (`sov-data-cli` **0.1.0**) used alongside `sov-cli` in Chau's local stack: video / document / web crawl / spider / search-harvest / memory / MCP / dashboard UI source.
+A Rust **data** CLI (`sov-data-cli` **0.1.0**) used alongside `sov-cli`: video / document / web crawl / spider / search-harvest / memory / MCP / dashboard UI source.
 
-This is a working local tool dump, **not** a marketed product. Paths and model seats on the original machine change often; configure everything for **your** localhost.
+This is a working snapshot, **not** a marketed product. Configure paths and seats for your own machine.
 
 ## Build
 
@@ -21,7 +21,7 @@ cargo install --path . --force
 
 ## Config / env
 
-Do **not** expect Chau's disk layout. Useful env vars:
+Configure paths and seats for your own machine. Useful env vars:
 
 - `SOV_SEARCH_URL` — search gateway / SearXNG base (default `http://127.0.0.1:8889`)
 - `SOV_QDRANT_URL` — default `http://127.0.0.1:6334`
@@ -38,7 +38,7 @@ npm install
 npm run build
 ```
 
-`serve` can expose a local dashboard (historically port `3002` on the author machine). Bind to whatever you configure; nothing here should require a Tailscale IP.
+`serve` can expose a local dashboard (example port `3002`). Bind to whatever you configure; nothing here should require a Tailscale IP.
 
 ## MCP wrapper
 
@@ -53,9 +53,9 @@ Runs the `sov-data-cli` binary from `PATH` / `SOV_DATA_CLI_PATH` only — no SSH
 
 - `data/`, embedding caches, onnxruntime tarballs
 - `ui/node_modules`, prebuilt `ui/dist`
-- Personal `deploy.sh` / `sync_*.sh` / docker wrappers that mounted `a personal home directory` and used password-based SSH
+- Deploy/sync scripts and docker wrappers that mounted a personal home directory or used password-based SSH
 - Release binaries and `target/`
 
 ## Honesty note
 
-Routes for summarization / memory / search assume **you** run compatible local services. If doctor-style checks fail, fix config — do not assume the author's seats.
+Routes for summarization / memory / search assume **you** run compatible local services. If doctor-style checks fail, fix your own config and seats.
