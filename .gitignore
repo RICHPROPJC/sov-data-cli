@@ -1,0 +1,17 @@
+/target/
+**/*.rs.bk
+.cargo-cache/
+.env
+.env.*
+!.env.example
+data/
+data_backup_*/
+.fastembed_cache/
+onnxruntime*/
+*.tgz
+ui/node_modules/
+ui/dist/
+__pycache__/
+*.pyc
+.DS_Store
+sov-data-cli
