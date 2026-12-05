@@ -1,3 +1,5 @@
+> **Team tree:** this standalone snapshot is also nested under [`RICHPROPJC/sov-cli`](https://github.com/RICHPROPJC/sov-cli) as `sov-data-cli/` (commit `f611505` on 2026-12-05). Prefer the monorepo for how `sov-cli` and `sov-data-cli` run together — see `docs/TEAM_RUNTIME.md` there. This repo is kept as a mirror; it was not deleted.
+
 # sov-data-cli
 
 Personal snapshot of a Rust **data** CLI (`sov-data-cli` **0.1.0**) used alongside `sov-cli` in Chau's local stack: video / document / web crawl / spider / search-harvest / memory / MCP / dashboard UI source.
